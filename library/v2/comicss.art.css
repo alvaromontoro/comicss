@@ -461,6 +461,7 @@ css-person,
       [arms~="right--20"] & { rotate: -20deg; }
       [arms~="right--25"] & { rotate: -25deg; }
       [arms~="right--30"] & { rotate: -30deg; }
+      [arms~="right--35"] & { rotate: -35deg; }
       [arms~="right--40"] & { rotate: -40deg; }
       [arms~="right--45"] & { rotate: -45deg; }
       [arms~="right--50"] & { rotate: -50deg; }
@@ -1081,6 +1082,138 @@ css-person,
         border-radius: 100% / 18%;
         background-repeat: no-repeat;
 
+      }
+    }
+  }
+
+  &[character="sia"i] {
+    --skin-color: #fafafa;
+    bottom: -1.4%;
+    
+    .head {
+      .hair-back-back {
+        left: 43%;
+        top: -5%;
+        width: 140%;
+        height: 140%;
+        translate: -50%;
+
+        &::before {
+          content: "";
+          inset: 0;
+          background: #f00;
+          border-radius: 100% / 12em 12em 100% 100%;
+          background:
+            radial-gradient(5% 15% at 0 50%, #0000 calc(100% - 1px), #000) 0 0 / 51% 100% no-repeat,
+            radial-gradient(7% 17% at 100% 45%, #0000 calc(100% - 1px), #000) 100% 0 / 51% 100% no-repeat
+            ;
+        }
+
+        &::after {
+          content: "";
+          width: 100%;
+          height: 100%;
+          top: 27%;
+          left: -6%;
+          scale: 1.05 0.45;
+          rotate: 15deg;
+          background: #f00;
+          border-radius: 100% / 12em 12em 100% 100%;
+          background:
+            radial-gradient(5% 15% at 0 50%, #0000 calc(100% - 1px), #000) 0 0 / 51% 100% no-repeat,
+            radial-gradient(5% 18% at 100% 45%, #0000 calc(100% - 1px), #000) 100% 0 / 51% 100% no-repeat
+            ;
+          clip-path: polygon(0 0, 100% 0, 100% 100%, 39% 100%, 36% 80%, 34% 100%, 31% 85%, 28% 100%,  0 100%);
+        }
+      }
+
+      .face {
+        width: 102%;
+        left: 50%;
+        translate: -50%;
+        border-radius: 4em 4em 4em 5em;
+        background:
+          radial-gradient(30% 10% at 35% 70%, #f001, #f000),
+          radial-gradient(30% 10% at 87.5% 70%, #f001, #f000),
+          var(--skin)
+          ;
+
+        .nose {
+          width: 16%;
+          translate: 0 -10%;
+          background: var(--skin-color);
+        }
+        
+        .mouth {
+          left: 63%;
+          width: 32%;
+          height: 6.5%;
+        }
+
+        .hair {
+          width: 104%;
+          left: 50%;
+          translate: -50%;
+          border-radius: 2em 2.5em 0 0;
+          height: 45%;
+          background: 
+            radial-gradient(70% 70% at 0 0, #000 calc(100% - 1px), #0000),
+            radial-gradient(100% 105% at 100% 100%, #0000 calc(100% - 1px), #000) 0 100% / 28% 37% no-repeat,
+            radial-gradient(40% 66% at 100% 0, #000 calc(100% - 1px), #0000),
+            #f000;
+        }
+
+        .eyebrow {
+          height: 3.5%;
+        }
+      }
+    }
+    
+    .body {
+      .arm {
+        left: 76.5%;
+        top: 15%;
+
+        & ~ & {
+          left: 5.5%;
+        }
+      }
+      
+      .chest {
+        width: 95%;
+        border: 0.3em solid;
+        box-shadow: 0 -0.2em #fff;
+        box-shadow: 0 -0.3em 0 -0.05em #fff;
+        border-radius: 100% / 50% 50% 50% 30%;
+        background: 
+          radial-gradient(100% 100% at 5% 30%, #000 45%, #0000 calc(45% + 1px)),
+          radial-gradient(100% 200% at 95% 0%, #0000 calc(46% - 1px), #000 46%) 0 100% / 100% 60% no-repeat,
+          radial-gradient(70% 180% at 10% 70%, #0000 45%, #000 calc(45% + 1px)) 100% 0 / 50% 60% no-repeat,
+          radial-gradient(70% 150% at 70% 50%, #000 45%, #0000 calc(45% + 1px)) 100% 100% / 50% 60% no-repeat,
+          #fff;
+        background:
+          radial-gradient(55% 100% at 0 75%, #000 calc(100% - 1px), #0000),
+          radial-gradient(85% 100% at 0 60%, #fff calc(100% - 1px), #000),
+          #fff
+          ;
+
+        &::before {
+          content: "";
+          width: 45%;
+          height: 45%;
+          border-radius: 50%;
+          background: #000;
+          border-radius: 100% / 100% 130% 50% 80%;
+          rotate: -10deg;
+          top: 5%;
+          left: 70%;
+          clip-path: polygon(50% 0, 120% 0%, 120% 120%, 30% 100%);
+          
+          left: 80%;
+          width: 30%;
+          border-radius: 0 0 25em 15em;
+          clip-path: polygon(70% 10%, 120% 120%, 30% 120%);
+        }
       }
     }
   }
