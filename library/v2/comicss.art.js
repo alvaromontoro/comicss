@@ -67,6 +67,9 @@ class CSSComic extends HTMLElement {
 
 const templatePerson = document.createElement('template');
 templatePerson.innerHTML = `
+  <div class="head">
+    <div class="hair-back-back"></div>
+  </div>
   <div class="body">
     <div class="arm"></div>
     <div class="chest"></div>
