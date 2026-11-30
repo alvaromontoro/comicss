@@ -2089,7 +2089,7 @@ const posts = [
     id: 270,
     uid: "new-project",
     boxes: 4,
-    title: "New Project",
+    title: "Next Project",
     ariaLabel: "comic with 4 panels in a 2x2 grid. Two characters look at each other, one says Let's use Tailwind in our next project. In the second panel the characters look at each other in silence. In the third panel the second character says No. The last panel is just the words The End."
   },
 ]
