@@ -239,7 +239,7 @@ echo "<!doctype html>
             </a>
           </li>
           <li>
-            <a href=\"https://comicss.printify.me\" rel=\"external payment nofollow\">
+            <a href=\"https://www.redbubble.com/people/alvaromontoro/explore\" rel=\"external payment nofollow\">
               <svg width=\"1em\" height=\"2em\" viewBox=\"0 0 100 100\" aria-hidden=\"true\">
                 <path d=\"M0,5 15,5 35,75 85,75 95,25 18,25\" stroke-linejoin=\"round\" />
                 <circle cx=\"40\" cy=\"90\" r=\"10\" style=\"fill:currentColor; stroke-width: 0\" />
@@ -471,7 +471,7 @@ echo "<!doctype html>
             </a>
           </li>
           <li>
-            <a href=\"https://comicss.printify.me\" rel=\"external payment nofollow\">
+            <a href=\"https://www.redbubble.com/people/alvaromontoro/explore\" rel=\"external payment nofollow\">
               <svg width=\"1em\" height=\"2em\" viewBox=\"0 0 100 100\" aria-hidden=\"true\">
                 <path d=\"M0,5 15,5 35,75 85,75 95,25 18,25\" stroke-linejoin=\"round\" />
                 <circle cx=\"40\" cy=\"90\" r=\"10\" style=\"fill:currentColor; stroke-width: 0\" />
