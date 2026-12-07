@@ -2092,4 +2092,11 @@ const posts = [
     title: "Next Project",
     ariaLabel: "comic with 4 panels in a 2x2 grid. Two characters look at each other, one says Let's use Tailwind in our next project. In the second panel the characters look at each other in silence. In the third panel the second character says No. The last panel is just the words The End."
   },
+  {
+    id: 271,
+    uid: "skewed",
+    boxes: 4,
+    title: "Skewed",
+    ariaLabel: "comic with 4 panels in a 2x2 grid showing a character getting more distorted and skewed in each panel. In the last one he looks ok, another character pops up and asks 'are you ok?' and he replies 'the world feels skewed when you are not around'"
+  },
 ]

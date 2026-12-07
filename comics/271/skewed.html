@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alvaro Montoro (alvaromontoro@gmail.com)" />
+    <meta name="keywords" content="comicss,webcomic,css,alvaro montoro,alvaro,montoro" />
+    <meta name="description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+
+    <title>comiCSS #271: Skewed</title>
+
+    <meta property="og:title" content="comiCSS" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://comicss.art" />
+    <meta property="og:image" content="https://comicss.art/comics/271/thumb.png" />
+    <meta property="og:description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="http://comicss.art/">
+    <meta name="twitter:title" content="comiCSS">
+    <meta name="twitter:description" content="comiCSS: A webcomic about CSS. Coded in CSS.">
+    <meta name="twitter:image" content="https://comicss.art/comics/271/thumb.png">
+    <link rel="monetization" href="https://fynbos.me/alvaro">
+
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <script src="../../library/v2/comicss.art.js" defer></script>
+    <link rel="stylesheet" href="../../library/v2/comicss.art.css">
+
+    <style>
+      css-panel:nth-of-type(1) {
+        css-person {
+          transform-origin: 0 100%;
+          transform: skew(-10deg);
+ 
+          .eyebrow ~ .eyebrow {
+            translate: 0 -50%;
+            rotate: 10deg;
+          }
+        }
+      }
+
+      css-panel:nth-of-type(2) {
+        css-person {
+          transform-origin: 0 100%;
+          transform: skew(20deg) skewY(10deg) scale(1,1.1);
+        }
+      }
+
+      css-panel:nth-of-type(3) {
+        css-person {
+          transform-origin: 60% 100%;
+          transform: skewY(-25deg) skew(-20deg) scale(1, 1.2);
+        }
+      }
+
+      css-panel:nth-of-type(4) {
+        css-speech:nth-of-type(1)::before {
+          transform-origin: 0 100%;
+          transform: skew(-10deg);
+        }
+
+        css-person[character="jill"] {
+          .eyebrow {
+            rotate: -5deg;
+            translate: 0 -50%;
+          }
+          .eyebrow ~ .eyebrow {
+            translate: 0 -50%;
+            rotate: 10deg;
+          }
+        }
+
+        css-person[character="al"] {
+          .eyebrow {
+            rotate: -2deg;
+          }
+          .eyebrow ~ .eyebrow {
+            rotate: 2deg;
+          }
+          .mouth {
+            mask: linear-gradient(#0000 30%, #000 0);
+            rotate: 4deg;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <css-comic title="Skewed">
+      <css-panel>
+        <css-person character="al" facing="left" left="85" mouth="sad small"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-person character="al" facing="left" right="10" eyebrows="high" mouth="frown small"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-person character="al" facing="left" right="10" eyebrows="high sad" mouth="frown"></css-person>        
+      </css-panel>
+
+      <css-panel>
+        <css-speech line="longest left-10" left="20">Are you ok?</css-speech>
+        <css-speech line="left-45 short" left="35" top="15" width="45" right-line>The world feels skewed when you are not around.</css-speech>
+        <css-person character="al" right="10" facing="left" mouth="smile small" arms="right--10 left-10 left-fold--15"></css-person>
+        <css-person character="jill" left="5" rotate="1" head="rotate--1" mouth="frown small sided side-right"></css-person>
+      </css-panel>
+    </css-comic>
+
+    <a href="/" class="back-to-home" style="position: fixed; bottom: 1rem; right: 1rem;" rel="up">See more comics</a>
+
+  </body>
+  </html>
