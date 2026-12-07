@@ -5136,4 +5136,23 @@
       <uri>https://alvaromontoro.com</uri>
     </author>
   </entry>
+  <entry>
+    <title>Skewed</title>
+    <link href="https://comicss.art/comics/271" />
+    <link rel="alternate" type="text/html" href="https://comicss.art/comics/271/skewed.html"/>
+    <id>https://comicss.art/comics/271</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>New Cartoon: Skewed</summary>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p><img src="https://comicss.art/comics/271/skewed.png" alt="comic with 4 panels in a 2x2 grid showing a character getting more distorted and skewed in each panel. In the last one he looks ok, another character pops up and asks 'are you ok?' and he replies 'the world feels skewed when you are not around'" /></p>
+      </div>
+    </content>
+    <rights>Copyright 2026 Alvaro Montoro</rights>
+    <author>
+      <name>Alvaro Montoro</name>
+      <email>alvaromontoro@gmail.com</email>
+      <uri>https://alvaromontoro.com</uri>
+    </author>
+  </entry>
 </feed>
