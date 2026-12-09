@@ -2099,4 +2099,12 @@ const posts = [
     title: "Skewed",
     ariaLabel: "comic with 4 panels in a 2x2 grid showing a character getting more distorted and skewed in each panel. In the last one he looks ok, another character pops up and asks 'are you ok?' and he replies 'the world feels skewed when you are not around'"
   },
+  {
+    id: 272,
+    uid: "midlife-crisis",
+    boxes: 1,
+    title: "Midlife Crisis",
+    vertical: true,
+    ariaLabel: "Cartoon titled SUP goes through a midlife crisis, in it a SUP HTML element with a sad face, holding a drink and saying 'If I am so super, why do I feel so small?'"
+  },
 ]

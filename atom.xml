@@ -5155,4 +5155,23 @@
       <uri>https://alvaromontoro.com</uri>
     </author>
   </entry>
+  <entry>
+    <title>Midlife Crisis</title>
+    <link href="https://comicss.art/comics/272" />
+    <link rel="alternate" type="text/html" href="https://comicss.art/comics/272/midlife-crisis.html"/>
+    <id>https://comicss.art/comics/272</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>New Cartoon: Midlife Crisis</summary>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p><img src="https://comicss.art/comics/272/midlife-crisis.png" alt="Cartoon titled SUP goes through a midlife crisis, in it a SUP HTML element with a sad face, holding a drink and saying 'If I am so super, why do I feel so small?'" /></p>
+      </div>
+    </content>
+    <rights>Copyright 2026 Alvaro Montoro</rights>
+    <author>
+      <name>Alvaro Montoro</name>
+      <email>alvaromontoro@gmail.com</email>
+      <uri>https://alvaromontoro.com</uri>
+    </author>
+  </entry>
 </feed>

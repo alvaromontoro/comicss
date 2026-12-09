@@ -2716,5 +2716,15 @@
       <enclosure url="https://comicss.art/comics/271/skewed.png" length="214000" type="image/png" />
       <author>alvaromontoro@gmail.com (Alvaro Montoro)</author>
     </item>
+    <item>
+      <guid isPermaLink="true">https://comicss.art/comics/272</guid>
+      <title>Midlife Crisis</title>
+      <link>https://comicss.art/comics/272</link>
+      <category>Comic strip</category>
+      <description>A cartoon coded in CSS from comiCSS.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://comicss.art/comics/272/midlife-crisis.png" length="206000" type="image/png" />
+      <author>alvaromontoro@gmail.com (Alvaro Montoro)</author>
+    </item>
   </channel>
 </rss>
