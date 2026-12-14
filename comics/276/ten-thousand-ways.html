@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alvaro Montoro (alvaromontoro@gmail.com)" />
+    <meta name="keywords" content="comicss,webcomic,css,alvaro montoro,alvaro,montoro" />
+    <meta name="description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+
+    <title>comiCSS</title>
+
+    <meta property="og:title" content="comiCSS" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://comicss.art" />
+    <meta property="og:image" content="https://comicss.art/comics/276/thumb.png" />
+    <meta property="og:description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="http://comicss.art/">
+    <meta name="twitter:title" content="comiCSS">
+    <meta name="twitter:description" content="comiCSS: A webcomic about CSS. Coded in CSS.">
+    <meta name="twitter:image" content="https://comicss.art/comics/276/thumb.png">
+    <link rel="monetization" href="https://fynbos.me/alvaro">
+
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <script src="../../library/v2/comicss.art.js" defer></script>
+    <link rel="stylesheet" href="../../library/v2/comicss.art.css">
+
+    <style>
+      css-panel:nth-of-type(1) {
+        css-person[character="al"] {
+          .eye { translate: 40% 10%; }
+        }
+        css-person[character="jill"] {
+          .eye { translate: -10% 0%; }
+        }
+      }
+
+      css-panel:nth-of-type(2) {
+        css-person[character="al"] {
+          .eye { translate: 30% 5%; }
+        }
+        css-person[character="jill"] {
+          .eye { translate: -30% -5%; }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <css-comic title="10,000 ways">
+      <css-panel>
+        <!-- <css-speech line="skewer" left="15" top="5" width="70">I've spent three hours trying to fix this CSS layout, I've tried so many ways and nothing!</css-speech> -->
+        <css-speech line="skewer" left="15" top="5" width="75">I've spent three hours trying to fix this CSS layout. I've tried so many ways, and nothing works!</css-speech>
+        <css-person character="al" left="5" height="tall" eyebrows="sad" mouth="frown side-right small sided" arms="right--15 right-fold--10 left-20 left-fold--20"></css-person>
+        <css-person character="jill" mouth="smile small" left="40" arms="left--10 left-fold--30 right-0 right-fold--5"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-speech line="left-50 long" top="5" left="15" right-line>"<em>I have not failed. I've just found 10,000 ways that won't work</em>."<br>&mdash;Thomas Edison</css-speech>
+        <!-- <css-speech line="left-50 longer" top="5" left="15" right-line>"<em>I have not failed. I've just found 10,000 ways that won't work.</em>."</css-speech> -->
+        <css-person character="al" mouth="flat small side-right" left="15" height="tall" arms="right--5 right-fold--10 left-5 left-fold--20"></css-person>
+        <css-person character="jill" mouth="small sided side-right" left="50" arms="left-20 left-fold--30 right-20 right-fold--10"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-person character="al" eyebrows="high" mouth="no-mouth" left="15" height="tall" arms="right--10 right-fold--10 left-15 left-fold--20"></css-person>
+        <css-person character="jill" mouth="smile small side-right" left="65" arms="left-15 right--20 right-fold--25"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <!-- <css-speech line="left-35 skewest" top="5" width="60" left="25">Are you sure Edison wasn't a web developer trying to center a div?</css-speech> -->
+        <css-speech line="left-35 skewest" top="10" width="65" left="25">Are you sure Edison wasn't just trying to center a div?</css-speech>
+        <css-person character="al" mouth="frown sided side-right small" eyebrows="high sad" left="20" height="tall" arms="right--25 right-fold--15 left-25 left-fold--10"></css-person>
+      </css-panel>
+    </css-comic>
+    <a href="/" style="position: fixed; bottom: 1rem; right: 1rem;" rel="up">See more comics</a>
+  </body>
+  </html>

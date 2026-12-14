@@ -2107,4 +2107,39 @@ const posts = [
     vertical: true,
     ariaLabel: "Cartoon titled SUP goes through a midlife crisis, in it a SUP HTML element with a sad face, holding a drink and saying 'If I am so super, why do I feel so small?'"
   },
+  {
+    id: 273,
+    uid: "quote-i",
+    boxes: 4,
+    title: "Quote (I)",
+    ariaLabel: "comic with 4 panels in a 2x2 grid titled 'Quote'. Two people are walking and talking: Person 1: People say I'm good at CSS, but that's not the case. I feel like a fraud, so I just spend even more time reading and working with it. Person 2: 'If people knw how hard I had to work to gain my mastery, it would not seem so wonderful at all.' Michelangelo. Person 1: [Shocked] Person 1: The ninja turtle?"
+  },
+  {
+    id: 274,
+    uid: "quote-ii",
+    boxes: 4,
+    title: "Quote (II)",
+    ariaLabel: "comic with 4 panels in a 2x2 grid titled 'Mastery'. Two people are walking and talking: Person 1: People say I'm good at CSS, but that's not the case. I feel like a fraud, so I just spend even more time reading and working with it. Person 2: 'If people knw how hard I had to work to gain my mastery, it would not seem so wonderful at all.' Michelangelo. Person 1: [Shocked] Person 1: Sure, but he only had to paint one ceiling. He never had to make it responsive!"
+  },
+  {
+    id: 275,
+    uid: "side-projects",
+    boxes: 4,
+    title: "Side Projects",
+    ariaLabel: "comic with 4 panels in a 2x2 grid titled 'Side projects'. Two people are walking and talking: Person 1: I have too many side projects. Before I even finish one, I'm already working on another. Person 2: 'Art is never finished, only abandoned.' Leonardo da Vinc. Person 1: [Shocked] Person 1: Leonardo would have made a great web developer."
+  },
+  {
+    id: 276,
+    uid: "ten-thousand-ways",
+    boxes: 4,
+    title: "10,000 Ways",
+    ariaLabel: "comic with 4 panels in a 2x2 grid titled '10,000 ways'. Two people are walking and talking: Person 1: I've spent three hours trying to fix this CSS layout. I've tried so many ways, and nothing works! Person 2: 'I have not failed. I've just found 10,000 ways that won't work' Thomas Edison. Person 1: [Shocked] Person 1: Are you sure Edison wasn't just trying to center a div?"
+  },
+  {
+    id: 277,
+    uid: "ai-everything",
+    boxes: 4,
+    title: "AI Everything",
+    ariaLabel: "comic with 4 panels in a 2x2 grid titled 'AI Everything'. Two people are walking and talking: Person 1: It's frustrating. Executives are all 'AI this,' 'AI that,' 'AI everything!' As if AI were the panacea for every issue. Person 2: 'Nothing is more dangerous than an idea, when you have only one idea.' Emile Chartier. Person 1: [Shocked] Person 1: Any chance we can book this Emile guy for our next all-hands?"
+  },
 ]
