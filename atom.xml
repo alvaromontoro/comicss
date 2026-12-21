@@ -5269,4 +5269,23 @@
       <uri>https://alvaromontoro.com</uri>
     </author>
   </entry>
+  <entry>
+    <title>Preparing for the Future</title>
+    <link href="https://comicss.art/comics/278" />
+    <link rel="alternate" type="text/html" href="https://comicss.art/comics/278/preparing-for-the-future.html"/>
+    <id>https://comicss.art/comics/278</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>New Cartoon: Preparing for the Future</summary>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p><img src="https://comicss.art/comics/278/preparing-for-the-future.png" alt="comic with 4 panels in a 2x2 grid titled 'Preparing for the future'. Two people are talking to each other. Character 1: AI is everywhere now: it writes requirements, codes, tests, pushes releases... There's not much left to do! Character 2: Maybe you should focus on things that humans can do but AI can't. Character 2: Well... It seems that AI cannot experience suffering or pain...  so I guess CSS was preparing me for this future all along." /></p>
+      </div>
+    </content>
+    <rights>Copyright 2026 Alvaro Montoro</rights>
+    <author>
+      <name>Alvaro Montoro</name>
+      <email>alvaromontoro@gmail.com</email>
+      <uri>https://alvaromontoro.com</uri>
+    </author>
+  </entry>
 </feed>
