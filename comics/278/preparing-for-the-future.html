@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alvaro Montoro (alvaromontoro@gmail.com)" />
+    <meta name="keywords" content="comicss,webcomic,css,alvaro montoro,alvaro,montoro" />
+    <meta name="description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+
+    <title>comiCSS</title>
+
+    <meta property="og:title" content="comiCSS" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://comicss.art" />
+    <meta property="og:image" content="https://comicss.art/comics/278/thumb.png" />
+    <meta property="og:description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="http://comicss.art/">
+    <meta name="twitter:title" content="comiCSS">
+    <meta name="twitter:description" content="comiCSS: A webcomic about CSS. Coded in CSS.">
+    <meta name="twitter:image" content="https://comicss.art/comics/278/thumb.png">
+    <link rel="monetization" href="https://fynbos.me/alvaro">
+
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <script src="../../library/v2/comicss.art.js" defer></script>
+    <link rel="stylesheet" href="../../library/v2/comicss.art.css">
+
+    <style>
+      css-panel:nth-of-type(2) {
+        css-speech::before {
+          height: 4.5em;
+        }
+      }
+      css-panel:nth-of-type(3) {
+        css-person[character="jill"] {
+          .mouth {
+            mask: linear-gradient(#0000 25%, #000 0);
+          }
+        }
+      }
+    </style>
+
+    
+  </head>
+  <body>
+
+    <!-- inspired by https://www.reddit.com/r/webcomics/comments/1xp99er/ai_fineliner_watercolor_oc/ -->
+    <css-comic title="Preparing for the future">
+      <css-panel>
+        <css-speech width="85" left="5" line="left-30 skew" top="5">AI is everywhere now: it writes requirements, codes, tests, pushes releases... There's not much left to do!</css-speech>
+        <css-person character="al" left="10" height="tall" eyebrows="high" mouth="frown side-left sided small" arms="left-20 left-fold--15 right--15"></css-person>
+        <css-person character="jill" facing="left" mouth="flat small side-right" right="10" arms="left-15 right--15"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-speech width="85" left="5" line="left-60 skew long" right-line top="10">Maybe you should focus on things that humans can do but AI can't.</css-speech>
+        <css-person character="al" rotate="1" head="rotate-2" left="10" height="tall" eyebrows="sad" mouth="no-mouth" arms="left-15 left-fold--15 right--10 right-fold--5"></css-person>
+        <css-person character="jill" facing="left" head="rotate--2" right="10" mouth="small sided side-right" arms="left-20 right--25"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-speech width="70" line="skewer left-25" left="15" top="10">Well... It seems that AI cannot experience suffering or pain...</css-speech>
+        <css-person character="al" rotate="1" head="rotate--1" left="10" height="tall" mouth="frown small" eyebrows="low"></css-person>
+        <css-person character="jill" facing="left" mouth="smile small" right="10" arms="left-20 right--15"></css-person>
+      </css-panel>
+
+      <css-panel>
+        <css-speech width="70" line="" left="15" top="10">...so I guess CSS was preparing me for this future all along.</css-speech>
+        <css-person character="al" rotate="0" head="rotate-1" left="10" height="tall" mouth="frown sided side-right small" eyebrows="sad" arms="left-25 right--25"></css-person>
+        <css-person character="jill" mouth="yawn small" eyebrows="high sad" facing="left" right="10" arms="left-20 right--20"></css-person>
+      </css-panel>
+    </css-comic>
+
+    <a href="/" style="position: fixed; bottom: 1rem; right: 1rem;" rel="up">See more comics</a>
+  </body>
+  </html>
