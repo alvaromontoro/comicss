@@ -2786,5 +2786,15 @@
       <enclosure url="https://comicss.art/comics/278/preparing-for-the-future.png" length="285000" type="image/png" />
       <author>alvaromontoro@gmail.com (Alvaro Montoro)</author>
     </item>
+    <item>
+      <guid isPermaLink="true">https://comicss.art/comics/279</guid>
+      <title>2027 CSS Bingo</title>
+      <link>https://comicss.art/comics/279</link>
+      <category>Comic strip</category>
+      <description>A cartoon coded in CSS from comiCSS.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://comicss.art/comics/279/bingo.png" length="172000" type="image/png" />
+      <author>alvaromontoro@gmail.com (Alvaro Montoro)</author>
+    </item>
   </channel>
 </rss>

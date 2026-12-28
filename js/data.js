@@ -2149,4 +2149,12 @@ const posts = [
     title: "Preparing for the Future",
     ariaLabel: "comic with 4 panels in a 2x2 grid titled 'Preparing for the future'. Two people are talking to each other. Character 1: AI is everywhere now: it writes requirements, codes, tests, pushes releases... There's not much left to do! Character 2: Maybe you should focus on things that humans can do but AI can't. Character 2: Well... It seems that AI cannot experience suffering or pain...  so I guess CSS was preparing me for this future all along."
   },
+  {
+    id: 279,
+    uid: "bingo",
+    boxes: 1,
+    title: "2027 CSS Bingo",
+    vertical: true,
+    ariaLabel: "Bingo card containing different CSS features not availble at the moment on all browsers"
+  },
 ]

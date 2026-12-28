@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alvaro Montoro (alvaromontoro@gmail.com)" />
+    <meta name="keywords" content="comicss,webcomic,css,alvaro montoro,alvaro,montoro" />
+    <meta name="description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+
+    <title>comiCSS</title>
+
+    <meta property="og:title" content="comiCSS" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://comicss.art" />
+    <meta property="og:image" content="https://comicss.art/comics/279/thumb.png" />
+    <meta property="og:description" content="comiCSS: A webcomic about CSS. Coded in CSS." />
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="http://comicss.art/">
+    <meta name="twitter:title" content="comiCSS">
+    <meta name="twitter:description" content="comiCSS: A webcomic about CSS. Coded in CSS.">
+    <meta name="twitter:image" content="https://comicss.art/comics/279/thumb.png">
+    <link rel="monetization" href="https://fynbos.me/alvaro">
+
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <style>
+      body {
+        background: #d55;
+        padding: 0;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+        font-size: 1vmin;
+        font-family: Roboto, Helvetica, Arial, Verdana, sans-serif;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 6.5em;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: #fff;
+      }
+
+      article {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        width: 80em;
+        aspect-ratio: 1;
+        gap: 0.75em;
+        border: 2em solid #fff;
+        background: #000;
+
+        div {
+          font-size: 1.66em;
+          background: #fff;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+
+          &:nth-child(13) {
+            background: #000;
+            color: #fff;
+            font-size: 3em;
+            text-transform: uppercase;
+            position: relative;
+            line-height: 0;
+            white-space: pre;
+
+            &::before {
+              content: "";
+              position: absolute;
+              top: 50%;
+              left: 50%;
+              translate: -50% -50%;
+              width: 45%;
+              aspect-ratio: 1;
+              border: 0.2em solid #fff;
+              border-radius: 50%;
+              mask: linear-gradient(#000 30%, #0000 0 70%, #000 0);
+            }
+          }
+
+          code {
+            font-size: 0.9em;
+            display: inline-block;
+            /* background: #ddd; */
+            padding: 0.25em;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>2027 CSS Bingo</h1>
+
+    <article>
+      <div><code>@mixin</code></div>
+      <div>spatial layout</div>
+      <div><code>hanging-punctuation</code></div>
+      <div><code>border-shape</code></div>
+      <div>grid lanes</div>
+      <div>pointer-driven animations</div>
+      <div><code>text-fit</code></div>
+      <div><code>:has-slotted</code></div>
+      <div>gap decorations</div>
+      <div><code>overflow-clip-margin</code></div>
+      <div><code>if()</code></div>
+      <div><code>random-item()</code></div>
+
+      <div>Free</div>
+      
+      <div><code>@function</code></div>
+      <div><code>font-synthesis-position</code></div>
+      <div><code>reading-flow</code></div>
+      <div><code>object-view-box</code></div>
+      <div>scroll-triggered animations</div>
+      <div><code>font-width</code></div>
+      <div><code>hyphenate-limit-lines</code></div>
+      <div><code>white-space-trim: discard-before</code></div>
+      <div><code>column-wrap</code></div>
+      <div>rounded <code>polygon()</code></div>
+      <div><code>wrap-inside</code></div>
+      <div><code>corner-shape</code></div>
+    </article>
+
+    <a href="/" style="position: fixed; bottom: 1rem; right: 1rem;" rel="up">See more comics</a>
+  </body>
+</html>
